@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RUET Hall Registration Form</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Times New Roman", Times, serif;
+      color: #000000;
+      padding: 24px;
+      line-height: 1.5;
+    }
+
+    .form-container {
+      max-width: 880px;
+      margin: 0 auto;
+      border: 1px solid #000000;
+      padding: 30px 36px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+      gap: 16px;
+    }
+
+    .header-text {
+      flex: 1;
+      text-align: center;
+    }
+
+    .header-text .motto {
+      font-style: italic;
+      font-size: 13px;
+    }
+
+    .header-text h1 {
+      font-size: 20px;
+      text-transform: uppercase;
+      margin: 4px 0;
+      letter-spacing: 0.5px;
+    }
+
+    .header-text h2 {
+      font-size: 16px;
+      text-decoration: underline;
+      margin-top: 6px;
+    }
+
+    .photo-box {
+      width: 115px;
+      height: 135px;
+      border: 1px solid #000000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 12px;
+      padding: 8px;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: bold;
+      margin: 22px 0 10px;
+      text-transform: uppercase;
+      border-bottom: 1px solid #000000;
+      padding-bottom: 3px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 24px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group.full-width {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    input[type="file"],
+    select,
+    textarea {
+      font-family: inherit;
+      font-size: 14px;
+      padding: 6px 8px;
+      border: 1px solid #444444;
+      width: 100%;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .radio-group {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 6px 0;
+    }
+
+    .radio-option,
+    .checkbox-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-weight: normal;
+      margin-bottom: 0;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .radio-option {
+      align-items: center;
+    }
+
+    .declaration-box {
+      margin-top: 16px;
+      padding: 12px;
+      border: 1px solid #444444;
+    }
+
+    .office-box {
+      margin-top: 24px;
+      padding: 14px 16px;
+      border: 1px dashed #000000;
+    }
+
+    .office-box .section-title {
+      margin-top: 0;
+      border-bottom: none;
+      text-align: center;
+      text-decoration: underline;
+    }
+
+    .signatures {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-top: 48px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .sig-box {
+      border-top: 1px solid #000000;
+      padding-top: 6px;
+    }
+
+    .actions {
+      margin-top: 28px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+    }
+
+    button {
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: bold;
+      padding: 8px 20px;
+      border: 1px solid #000000;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    @media (max-width: 640px) {
+      .header {
+        flex-direction: column;
+      }
+
+      .info-grid,
+      .signatures {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <div class="header">
+      <div class="header-text">
+        <p class="motto">Heaven's Light is Our Guide</p>
+        <h1>Rajshahi University of Engineering &amp; Technology, Bangladesh</h1>
+        <h2>Residential Hall Registration / Seat Allotment Form</h2>
+      </div>
+      <div class="photo-box">
+        Affix Passport Size Photo
+      </div>
+    </div>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+      <!-- 1. Student & Academic Information -->
+      <div class="section-title">1. Student &amp; Academic Information</div>
+      <div class="info-grid">
+        <div class="form-group full-width">
+          <label for="full-name">Full Name of the Student</label>
+          <input type="text" id="full-name" name="full_name" placeholder="Enter full name as per SSC/HSC certificate" required>
+        </div>
+
+        <div class="form-group">
+          <label for="roll-no">Roll No.</label>
+          <input type="text" id="roll-no" name="roll_no" placeholder="e.g., 2304001" required>
+        </div>
+
+        <div class="form-group">
+          <label for="reg-no">Registration No.</label>
+          <input type="text" id="reg-no" name="reg_no" placeholder="e.g., 12345" required>
+        </div>
+
+        <div class="form-group">
+          <label for="department">Department</label>
+          <select id="department" name="department" required>
+            <option value="">-- Select Department --</option>
+            <option value="ETE">Electronics &amp; Telecommunication Engineering (ETE)</option>
+            <option value="EEE">Electrical &amp; Electronic Engineering (EEE)</option>
+            <option value="CSE">Computer Science &amp; Engineering (CSE)</option>
+            <option value="ECE">Electrical &amp; Computer Engineering (ECE)</option>
+            <option value="ME">Mechanical Engineering (ME)</option>
+            <option value="CE">Civil Engineering (CE)</option>
+            <option value="IPE">Industrial &amp; Production Engineering (IPE)</option>
+            <option value="GCE">Glass &amp; Ceramic Engineering (GCE)</option>
+            <option value="MTE">Mechatronics Engineering (MTE)</option>
+            <option value="MSE">Materials Science &amp; Engineering (MSE)</option>
+            <option value="CFPE">Chemical &amp; Food Process Engineering (CFPE)</option>
+            <option value="BECM">Building Engineering &amp; Construction Management (BECM)</option>
+            <option value="URP">Urban &amp; Regional Planning (URP)</option>
+            <option value="ARCH">Architecture (ARCH)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="series">Series / Academic Session</label>
+          <input type="text" id="series" name="series" placeholder="e.g., 23 Series (2023-2024)" required>
+        </div>
+
+        <div class="form-group">
+          <label for="year-semester">Current Year &amp; Semester</label>
+          <select id="year-semester" name="year_semester" required>
+            <option value="">-- Select Year &amp; Semester --</option>
+            <option value="1st Year Odd">1st Year Odd Semester</option>
+            <option value="1st Year Even">1st Year Even Semester</option>
+            <option value="2nd Year Odd">2nd Year Odd Semester</option>
+            <option value="2nd Year Even">2nd Year Even Semester</option>
+            <option value="3rd Year Odd">3rd Year Odd Semester</option>
+            <option value="3rd Year Even">3rd Year Even Semester</option>
+            <option value="4th Year Odd">4th Year Odd Semester</option>
+            <option value="4th Year Even">4th Year Even Semester</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="cgpa">Current CGPA / Merit Position</label>
+          <input type="text" id="cgpa" name="cgpa" placeholder="e.g., 3.75 or Merit 250">
+        </div>
+
+        <div class="form-group">
+          <label>Gender</label>
+          <div class="radio-group">
+            <label class="radio-option">
+              <input type="radio" name="gender" value="Male" required> Male
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="gender" value="Female"> Female
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="gender" value="Other"> Other
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="blood-group">Blood Group</label>
+          <select id="blood-group" name="blood_group" required>
+            <option value="">-- Select Blood Group --</option>
+            <option value="A+">A+</option>
+            <option value="A-">A-</option>
+            <option value="B+">B+</option>
+            <option value="B-">B-</option>
+            <option value="AB+">AB+</option>
+            <option value="AB-">AB-</option>
+            <option value="O+">O+</option>
+            <option value="O-">O-</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="mobile">Student Mobile Number</label>
+          <input type="tel" id="mobile" name="mobile" placeholder="e.g., 01XXXXXXXXX" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="e.g., student@ruet.ac.bd" required>
+        </div>
+      </div>
+
+      <!-- 2. Family & Guardian Information -->
+      <div class="section-title">2. Family &amp; Guardian Details</div>
+      <div class="info-grid">
+        <div class="form-group">
+          <label for="father-name">Father's Name</label>
+          <input type="text" id="father-name" name="father_name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="mother-name">Mother's Name</label>
+          <input type="text" id="mother-name" name="mother_name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="father-occupation">Father's / Guardian's Occupation</label>
+          <input type="text" id="father-occupation" name="father_occupation" required>
+        </div>
+
+        <div class="form-group">
+          <label for="monthly-income">Family Monthly Income (BDT)</label>
+          <input type="number" id="monthly-income" name="monthly_income" min="0" placeholder="e.g., 30000" required>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="permanent-address">Permanent Address</label>
+          <textarea id="permanent-address" name="permanent_address" rows="2" placeholder="Village/House, Post Office, Upazila/Thana, District" required></textarea>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="present-address">Present Address</label>
+          <textarea id="present-address" name="present_address" rows="2" placeholder="Current residential address" required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="guardian-name">Local / Emergency Guardian Name</label>
+          <input type="text" id="guardian-name" name="guardian_name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="guardian-relation">Relationship with Student</label>
+          <input type="text" id="guardian-relation" name="guardian_relation" placeholder="e.g., Father, Uncle" required>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="guardian-phone">Guardian Contact Number</label>
+          <input type="tel" id="guardian-phone" name="guardian_phone" placeholder="e.g., 01XXXXXXXXX" required>
+        </div>
+      </div>
+
+      <!-- 3. Hall Preference & Attachments -->
+      <div class="section-title">3. Hall Preference &amp; Required Documents</div>
+      <div class="info-grid">
+        <div class="form-group">
+          <label for="preferred-hall">Preferred Hall</label>
+          <select id="preferred-hall" name="preferred_hall" required>
+            <option value="">-- Select Preferred Hall --</option>
+            <option value="Shahid Lt. Selim Hall">Shahid Lt. Selim Hall</option>
+            <option value="Shahid Abdul Hamid Hall">Shahid Abdul Hamid Hall</option>
+            <option value="Shahid President Ziaur Rahman Hall">Shahid President Ziaur Rahman Hall</option>
+            <option value="Shahid Shahidul Islam Hall">Shahid Shahidul Islam Hall</option>
+            <option value="Tin Shed Hall">Tin Shed Hall</option>
+            <option value="Ladies Hall">Ladies Hall</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="roommate-pref">Preferred Roommate Roll No. (Optional)</label>
+          <input type="text" id="roommate-pref" name="roommate_pref" placeholder="Leave blank if none">
+        </div>
+
+        <div class="form-group">
+          <label for="photo-upload">Passport Size Photo</label>
+          <input type="file" id="photo-upload" name="photo_upload" accept="image/*" required>
+        </div>
+
+        <div class="form-group">
+          <label for="id-upload">Student ID Card / Admission Slip</label>
+          <input type="file" id="id-upload" name="id_upload" accept="image/*,.pdf" required>
+        </div>
+
+        <div class="form-group">
+          <label for="fee-slip">Latest Semester Fee Payment Slip</label>
+          <input type="file" id="fee-slip" name="fee_slip" accept="image/*,.pdf" required>
+        </div>
+
+        <div class="form-group">
+          <label for="nid-upload">NID / Birth Certificate</label>
+          <input type="file" id="nid-upload" name="nid_upload" accept="image/*,.pdf" required>
+        </div>
+      </div>
+
+      <!-- 4. Declaration -->
+      <div class="section-title">4. Declaration</div>
+      <div class="declaration-box">
+        <label class="checkbox-option">
+          <input type="checkbox" name="declaration" required>
+          <span>I hereby declare that the information provided above is true and correct. If allotted a seat, I promise to abide by all rules, regulations, and disciplinary codes of the RUET residential hall.</span>
+        </label>
+      </div>
+
+      <div class="info-grid" style="margin-top: 14px;">
+        <div class="form-group">
+          <label for="application-date">Date of Application</label>
+          <input type="date" id="application-date" name="application_date" required>
+        </div>
+      </div>
+
+      <!-- 5. Office Use Only -->
+      <div class="office-box">
+        <div class="section-title">For Hall Office Use Only</div>
+        <div class="info-grid">
+          <div class="form-group">
+            <label for="allotted-hall">Allotted Hall Name</label>
+            <input type="text" id="allotted-hall" name="allotted_hall" readonly placeholder="To be filled by office">
+          </div>
+          <div class="form-group">
+            <label for="room-seat">Allotted Room No. &amp; Seat No.</label>
+            <input type="text" id="room-seat" name="room_seat" readonly placeholder="To be filled by office">
+          </div>
+        </div>
+
+        <div class="signatures">
+          <div class="sig-box">Signature of the Student</div>
+          <div class="sig-box">Signature of the Provost</div>
+        </div>
+      </div>
+
+      <!-- Form Buttons -->
+      <div class="actions">
+        <button type="reset">Reset Form</button>
+        <button type="submit">Submit Application</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

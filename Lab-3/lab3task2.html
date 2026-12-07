@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Registration Form</title>
+</head>
+
+<body>
+
+    <h2 align="center">COURSE REGISTRATION FORM</h2>
+
+    <form>
+
+        <fieldset>
+            <legend>Student Information</legend>
+
+            Name:
+            <input type="text" name="name"><br><br>
+
+            Student ID:
+            <input type="text" name="id"><br><br>
+
+            Department:
+            <select name="department">
+                <option>ETE</option>
+                <option>EEE</option>
+                <option>CSE</option>
+                <option>ME</option>
+            </select><br><br>
+
+            Email:
+            <input type="email" name="email"><br><br>
+
+            Phone:
+            <input type="tel" name="phone"><br><br>
+
+            Gender:
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Course Information</legend>
+
+            Select Semester:
+            <select name="semester">
+                <option>1st Semester</option>
+                <option>2nd Semester</option>
+                <option>3rd Semester</option>
+                <option>4th Semester</option>
+                <option>5th Semester</option>
+                <option>6th Semester</option>
+                <option>7th Semester</option>
+                <option>8th Semester</option>
+            </select>
+
+            <br><br>
+
+            Select Courses:<br><br>
+
+            <input type="checkbox" name="course" value="ETE3111">
+            ETE 3111 - Digital Communication<br>
+
+            <input type="checkbox" name="course" value="ETE3113">
+            ETE 3113 - Microwave Engineering<br>
+
+            <input type="checkbox" name="course" value="ETE3115">
+            ETE 3115 - Numerical Methods in Engineering<br>
+
+            <input type="checkbox" name="course" value="ETE3117">
+            ETE 3117 - Control System<br>
+
+            <input type="checkbox" name="course" value="EEE3153">
+            EEE 3153 - Power System<br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            Address:<br>
+            <textarea name="address" rows="4" cols="40"></textarea>
+
+            <br><br>
+
+           
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
